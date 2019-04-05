@@ -4,7 +4,7 @@ femtoPy is a set of data analysis & simulation software developed for applicatio
 ## Header
 The header module imports numpy/matplotlib, modifies the default matplotlib style, and has a number of helper functions for dealing with figures
 
-## THz
+## [THz](https://github.com/dnp33/femtoPy/wiki/THz)
 The THz module contains:
 * **TDS:** a set of codes for terahertz-time-domain spectroscopy
 * **TRTS:** a set of codes for time-resolved-terahertz spectroscopy
