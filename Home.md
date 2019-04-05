@@ -9,12 +9,12 @@ The THz module contains:
 * **TDS:** a set of codes for terahertz-time-domain spectroscopy
 * **TRTS:** a set of codes for time-resolved-terahertz spectroscopy
 
-## Diffusion
+## [Diffusion](https://github.com/dnp33/femtoPy/wiki/Diffusion)
 * **classes:** class that hold information about material (mobility, temperature, recombination coefficients)
 * **functions:** set of functions that build matrices encode various operations (differentiation, recombination, etc.)
 * **poisson:** calculate the electric field from charge distributions
 
-## Optics
+## [Optics](https://github.com/dnp33/femtoPy/wiki/THz)
 The Optics module contains:
 * **Absorption:** simulation of the depth dependent density using a saturation model and monochromatic optical excitation
 * **Fresnel:** calculate Fresnel coefficients for the complex reflection & transmission coefficients at a single interface
