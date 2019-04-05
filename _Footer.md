@@ -1,0 +1,1 @@
+femtoPy is developed and maintained by David N. Purschke & collaborators
