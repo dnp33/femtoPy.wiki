@@ -1,8 +1,7 @@
 # Welcome to the femtoPy wiki!
-femtoPy is a set of data analysis & simulation software developed for applications optics, semiconductor physics, and spectroscopy. It is currently changing constantly; you should use it at your own risk.
+femtoPy is a set of data analysis & simulation software developed for applications optics, semiconductor physics, and spectroscopy. It is currently changing constantly; you should use it at your own risk. It is structured so that different modules contain codes to model similar physical phenomena, _e.g._, optics. <br />
 
-## Header
-The header module imports numpy/matplotlib, modifies the default matplotlib style, and has a number of helper functions for dealing with figures
+The header module imports numpy/matplotlib, modifies the default matplotlib style, and has a number of helper functions for dealing with figures.
 
 ## [THz](https://github.com/dnp33/femtoPy/wiki/THz)
 The THz module contains:
