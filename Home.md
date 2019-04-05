@@ -1,5 +1,5 @@
 # Welcome to the femtoPy wiki!
-femtoPy is a set of data analysis & simulation software developed for applications optics, semiconductor physics, and spectroscopy. It is currently under development 100% percent of the time and therefore you should use it at your own risk.
+femtoPy is a set of data analysis & simulation software developed for applications optics, semiconductor physics, and spectroscopy. It is currently changing constantly; you should use it at your own risk.
 
 ## Header
 The header module imports numpy/matplotlib, modifies the default matplotlib style, and has a number of helper functions for dealing with figures
