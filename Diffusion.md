@@ -4,9 +4,9 @@ Diffusion is a module to simulate ambipolar & coupled diffusion in semiconductor
 ### Grid
 Finite difference grid in 1+1d.<br/><br/>
 **Arguments:** <br/>
-**dt (dy):** temporal (spatial) grid spacing<br/>
+**dt (dz):** temporal (spatial) grid spacing<br/>
 **t_min(t_max):** min(max) time of simulation<br/>
-**y_min(y_max):** min(max)<br/><br/>
+**z_min(z_max):** min(max) depth of simulation<br/><br/>
 **Member Functions**<br/>
 **time:** return array (rather than matrix) with time vector<br/>
 **depth:** return array with depth vector<br/>
